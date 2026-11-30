@@ -1,5 +1,20 @@
 [
   {
+    "id": "0626f940fd04",
+    "date": "2026-11-30",
+    "org": "palantir",
+    "orgName": "Palantir",
+    "headline": "Poland picks Palantir’s Maven to power military decision-making with AI",
+    "summary": "Poland has signed a contract with American technology company Palantir Technologies to secure its Maven Smart System software and support military decision-making with artificial intelligence (AI).",
+    "sourceUrl": "https://www.defensenews.com/global/europe/2026/11/30/poland-picks-palantirs-maven-to-power-military-decision-making-with-ai/",
+    "sourceName": "Defense News",
+    "sourceType": "press",
+    "themes": [
+      "c2"
+    ],
+    "region": "US"
+  },
+  {
     "id": "23d7ee8ed497",
     "date": "2026-11-25",
     "org": "unmapped",
