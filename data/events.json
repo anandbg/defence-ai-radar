@@ -1,5 +1,61 @@
 [
   {
+    "id": "e38ad563dfc3",
+    "date": "2026-12-02",
+    "org": "unmapped",
+    "orgName": "UK Gov — Ministry of Defence",
+    "headline": "British AI to strengthen defence and cut government costs",
+    "summary": "Minister for AI Kanishka Narayan has announced the first two winners of a scheme which backs British AI companies to develop cutting-edge technology",
+    "sourceUrl": "https://www.gov.uk/government/news/british-ai-to-strengthen-defence-and-cut-government-costs",
+    "sourceName": "UK Gov — Ministry of Defence",
+    "sourceType": "official",
+    "themes": [],
+    "region": "UK"
+  },
+  {
+    "id": "69cd032f63c8",
+    "date": "2026-12-01",
+    "org": "unmapped",
+    "orgName": "Air & Space Forces Magazine",
+    "headline": "How AI Will Change the Way the Air Force Does Wargames",
+    "summary": "The growth of artificial intelligence will transform military wargaming in the years to come, a top Air Force official said Nov. 30—not just in how the service prepares participants acting as U. S.",
+    "sourceUrl": "https://www.airandspaceforces.com/how-ai-will-change-air-force-wargames/",
+    "sourceName": "Air & Space Forces Magazine",
+    "sourceType": "press",
+    "themes": [],
+    "region": "US"
+  },
+  {
+    "id": "989404c576c5",
+    "date": "2026-12-01",
+    "org": "unmapped",
+    "orgName": "Naval News",
+    "headline": "Rheinmetall Unveils Semi-Autonomous ‘MEC 80’ Arsenal Ship With 32 VLS Cells",
+    "summary": "Rheinmetall has unveiled the semi-autonomous MEC 80 arsenal ship, an 80-meter uncrewed vessel with 32 VLS cells designed to team with the GMF 140 frigate.",
+    "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/rheinmetall-unveils-mec-80-arsenal-ship/",
+    "sourceName": "Naval News",
+    "sourceType": "press",
+    "themes": [
+      "autonomy"
+    ],
+    "region": "Europe"
+  },
+  {
+    "id": "ac61765ce5cd",
+    "date": "2026-11-30",
+    "org": "unmapped",
+    "orgName": "DARPA News",
+    "headline": "Autonomous soaring flight: from theory to reality",
+    "summary": "New RFI seeks insights to expand capability across UAS ecosystem.",
+    "sourceUrl": "https://www.darpa.mil/news/2026/autonomous-soaring-flight-theory-to-reality",
+    "sourceName": "DARPA News",
+    "sourceType": "official",
+    "themes": [
+      "autonomy"
+    ],
+    "region": "US"
+  },
+  {
     "id": "0626f940fd04",
     "date": "2026-11-30",
     "org": "palantir",
