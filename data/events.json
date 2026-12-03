@@ -1,5 +1,18 @@
 [
   {
+    "id": "e1bf5309c87c",
+    "date": "2026-12-02",
+    "org": "unmapped",
+    "orgName": "Air & Space Forces Magazine",
+    "headline": "Air Force Puts More Funding Toward AI Software to Analyze Drone Incursions at Bases",
+    "summary": "As U. S. military bases around the globe confront a rash of drone incursions, the Air Force is putting new funding into artificial intelligence software developed under one of its major commands to more quickly and deeply understand the patterns of these incidents.",
+    "sourceUrl": "https://www.airandspaceforces.com/usaf-funds-software-to-analyze-drone-flights-over-amc-bases/",
+    "sourceName": "Air & Space Forces Magazine",
+    "sourceType": "press",
+    "themes": [],
+    "region": "US"
+  },
+  {
     "id": "e38ad563dfc3",
     "date": "2026-12-02",
     "org": "unmapped",
@@ -11,6 +24,49 @@
     "sourceType": "official",
     "themes": [],
     "region": "UK"
+  },
+  {
+    "id": "8c1b01bacb13",
+    "date": "2026-12-02",
+    "org": "unmapped",
+    "orgName": "DefenseScoop",
+    "headline": "Internal Pentagon memo sets near-term deadlines to firm up Autonomous Warfare Command",
+    "summary": "The guidance from Project Agincourt leadership was issued exactly two months after Pete Hegseth proposed the standup of AutoWarCom.",
+    "sourceUrl": "https://defensescoop.com/2026/12/02/pentagon-memo-autonomous-warfare-command-deadlines/",
+    "sourceName": "DefenseScoop",
+    "sourceType": "press",
+    "themes": [
+      "autonomy"
+    ],
+    "region": "US"
+  },
+  {
+    "id": "12635353a9ba",
+    "date": "2026-12-02",
+    "org": "unmapped",
+    "orgName": "Defense One — All",
+    "headline": "NATO cyberdefense spending rises 10X as AI threats grow, official says",
+    "summary": "AI was used in recent penetrations of U. S. , Canadian systems—and is being used by alliance defenders to find weaknesses in their own systems.",
+    "sourceUrl": "https://www.defenseone.com/threats/2026/12/nato-cyberdefense-spending-ai/417523/",
+    "sourceName": "Defense One — All",
+    "sourceType": "press",
+    "themes": [
+      "cyber"
+    ],
+    "region": "US"
+  },
+  {
+    "id": "94187990ddc4",
+    "date": "2026-12-02",
+    "org": "unmapped",
+    "orgName": "Air & Space Forces Magazine",
+    "headline": "USAF Expands Use of AI Tool to Plan Munitions Storage Across the Service",
+    "summary": "As the U. S. military plans to spend billions of dollars for thousands of munitions, Pentagon and Air Force officials are working on ways to better store new and existing weapons.",
+    "sourceUrl": "https://www.airandspaceforces.com/usaf-expands-ai-tool-plan-munitions-storage/",
+    "sourceName": "Air & Space Forces Magazine",
+    "sourceType": "press",
+    "themes": [],
+    "region": "US"
   },
   {
     "id": "69cd032f63c8",
@@ -4744,6 +4800,21 @@
     "sourceType": "official",
     "themes": [
       "autonomy"
+    ],
+    "region": "US"
+  },
+  {
+    "id": "7320670d3afb",
+    "date": "2026-02-13",
+    "org": "unmapped",
+    "orgName": "Air & Space Forces Magazine",
+    "headline": "Pentagon Brings ChatGPT into Its Official AI Tool Set",
+    "summary": "The Pentagon’s adoption of generative artificial intelligence tools—including the recent addition of the world’s most popular model, ChatGPT—holds promise for more efficient work for Department of Defense personnel but also poses risks unless users remain vigilant, experts told…",
+    "sourceUrl": "https://www.airandspaceforces.com/pentagon-adds-chatgpt-official-ai-tool-set/",
+    "sourceName": "Air & Space Forces Magazine",
+    "sourceType": "press",
+    "themes": [
+      "genai"
     ],
     "region": "US"
   }
