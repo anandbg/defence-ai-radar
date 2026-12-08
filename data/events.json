@@ -1,5 +1,50 @@
 [
   {
+    "id": "3e3e59a7032a",
+    "date": "2026-12-08",
+    "org": "unmapped",
+    "orgName": "Breaking Defense",
+    "headline": "Army tests AI targeting system to down drones in CENTCOM",
+    "summary": "The “big lesson learned” from exercises is “there needs to be a way to try to automate drone defeat,” said Nolan White, an engineer at the Army’s C5ISR Center.",
+    "sourceUrl": "https://breakingdefense.com/2026/12/army-tests-ai-targeting-system-to-down-drones-in-centcom/",
+    "sourceName": "Breaking Defense",
+    "sourceType": "press",
+    "themes": [
+      "isr"
+    ],
+    "region": "US"
+  },
+  {
+    "id": "260c4e971d55",
+    "date": "2026-12-08",
+    "org": "unmapped",
+    "orgName": "Naval News",
+    "headline": "UK Royal Navy Readies Project ‘Mako’ Autonomous Mine Neutralisation System for Deployment",
+    "summary": "The UK Royal Navy has demonstrated Project Mako, a rapidly fielded autonomous mine neutralisation system pairing Vahana USVs with Rovtech Valor ROVs.",
+    "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/uk-royal-navy-project-mako-autonomous-mcm/",
+    "sourceName": "Naval News",
+    "sourceType": "press",
+    "themes": [
+      "autonomy"
+    ],
+    "region": "Europe"
+  },
+  {
+    "id": "f4995d529c18",
+    "date": "2026-12-08",
+    "org": "unmapped",
+    "orgName": "Breaking Defense",
+    "headline": "Without FY27 funding for AI infrastructure and autonomy, Pentagon CTO says he will ‘be bummed’",
+    "summary": "Emil Michael identified AI computing infrastructure and autonomous warfare capabilities as two of his top priorities for the department, both of which are heavily reliant on funding from a stalled $350 billion reconciliation package.",
+    "sourceUrl": "https://breakingdefense.com/2026/12/without-fy27-funding-for-ai-infrastructure-and-autonomy-pentagon-cto-says-he-will-be-bummed/",
+    "sourceName": "Breaking Defense",
+    "sourceType": "press",
+    "themes": [
+      "autonomy"
+    ],
+    "region": "US"
+  },
+  {
     "id": "d5114603eb47",
     "date": "2026-12-07",
     "org": "unmapped",
@@ -8,6 +53,32 @@
     "summary": "Ominous messages are coming from top U. S. officials over the Chinese military's rapid advances in networking that put targets at risk globally.",
     "sourceUrl": "https://www.twz.com/news-features/chinas-surging-ai-fueled-kill-web-battle-networks-risk-eroding-key-u-s-military-advantage",
     "sourceName": "The War Zone (TWZ)",
+    "sourceType": "press",
+    "themes": [],
+    "region": "US"
+  },
+  {
+    "id": "7d35f0352146",
+    "date": "2026-12-07",
+    "org": "unmapped",
+    "orgName": "Defense One — All",
+    "headline": "Pentagon is developing baseline AI training for personnel",
+    "summary": "The Defense Intelligence Training and Education Board is working on some \"very basic\" requirements, a top training official said.",
+    "sourceUrl": "https://www.defenseone.com/policy/2026/12/pentagon-developing-baseline-ai-training/417618/",
+    "sourceName": "Defense One — All",
+    "sourceType": "press",
+    "themes": [],
+    "region": "US"
+  },
+  {
+    "id": "bc7583cc165e",
+    "date": "2026-12-07",
+    "org": "unmapped",
+    "orgName": "DefenseScoop",
+    "headline": "Walter Reed Army Institute of Research seeks to develop AI tool to screen for adjustment disorders among troops",
+    "summary": "“By identifying complex predictive signatures, the algorithm will achieve an optimized sensitivity and specificity balance for detection of AjD,” according to an RFI.",
+    "sourceUrl": "https://defensescoop.com/2026/12/07/adjustment-disorder-military-service-members-ai/",
+    "sourceName": "DefenseScoop",
     "sourceType": "press",
     "themes": [],
     "region": "US"
