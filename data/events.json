@@ -1,5 +1,20 @@
 [
   {
+    "id": "89d4860e2d2e",
+    "date": "2026-12-09",
+    "org": "unmapped",
+    "orgName": "Air & Space Forces Magazine",
+    "headline": "Air Force Cyber Boss Details AI Tools and Threats",
+    "summary": "The Air Force’s top cyber commander wants to use artificial intelligence tools to defend the service’s digital posture, but he also cautioned that many cyber initiatives started before the recent explosion of AI tools must be reevaluated.",
+    "sourceUrl": "https://www.airandspaceforces.com/air-force-cyber-boss-ai-tools-threats/",
+    "sourceName": "Air & Space Forces Magazine",
+    "sourceType": "press",
+    "themes": [
+      "cyber"
+    ],
+    "region": "US"
+  },
+  {
     "id": "3e3e59a7032a",
     "date": "2026-12-08",
     "org": "unmapped",
@@ -11,6 +26,21 @@
     "sourceType": "press",
     "themes": [
       "isr"
+    ],
+    "region": "US"
+  },
+  {
+    "id": "fe287a83693d",
+    "date": "2026-12-08",
+    "org": "unmapped",
+    "orgName": "Army Times",
+    "headline": "Autonomous Black Hawk navigates, lands without assistance",
+    "summary": "The recent demo was a \"significant step\" in the Army's effort to convert existing UH-60L Black Hawks into aircraft that can operate with or without pilots.",
+    "sourceUrl": "https://www.armytimes.com/industry/techwatch/2026/12/08/autonomous-black-hawk-navigates-lands-without-assistance/",
+    "sourceName": "Army Times",
+    "sourceType": "press",
+    "themes": [
+      "autonomy"
     ],
     "region": "US"
   },
