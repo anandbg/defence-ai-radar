@@ -1,5 +1,74 @@
 [
   {
+    "id": "6c5faa0ac4fb",
+    "date": "2026-12-10",
+    "org": "unmapped",
+    "orgName": "Breaking Defense",
+    "headline": "Air Force aims to slash EW update time in half with new AI, ‘Anubis’",
+    "summary": "The long-term goal: After an aircraft spots a threat, an updated Mission Data File could be developed and uploaded in-flight.",
+    "sourceUrl": "https://breakingdefense.com/2026/12/air-force-aims-to-slash-ew-update-time-in-half-with-new-ai-anubis/",
+    "sourceName": "Breaking Defense",
+    "sourceType": "press",
+    "themes": [
+      "data"
+    ],
+    "region": "US"
+  },
+  {
+    "id": "dd8911844459",
+    "date": "2026-12-10",
+    "org": "anduril",
+    "orgName": "Anduril",
+    "headline": "British AH-64 Apaches To Get Anduril’s Autonomous Wingmen (Updated)",
+    "summary": "Project Nyx will pair British attack helicopters with autonomous drones, extending their reach and survivability on future battlefields.",
+    "sourceUrl": "https://www.twz.com/air/british-ah-64-apaches-to-get-andurils-autonomous-wingmen-reports",
+    "sourceName": "The War Zone (TWZ)",
+    "sourceType": "press",
+    "themes": [
+      "autonomy"
+    ],
+    "region": "US"
+  },
+  {
+    "id": "b742c19b28c8",
+    "date": "2026-12-10",
+    "org": "thales",
+    "orgName": "Thales",
+    "headline": "France starts AI flight tests on modified Mirage 2000Ds",
+    "summary": "The French Air and Space Force flew a Mirage 2000D with artificial intelligence software on board for the first time on Tuesday, testing a Thales program that plans flight routes through areas covered by enemy air defenses, France’s Ministry of the Armed Forces and Veterans said…",
+    "sourceUrl": "https://defence-blog.com/france-starts-ai-flight-tests-on-modified-mirage-2000ds/",
+    "sourceName": "Defence Blog",
+    "sourceType": "press",
+    "themes": [],
+    "region": "Europe"
+  },
+  {
+    "id": "c252ad9ddc16",
+    "date": "2026-12-10",
+    "org": "unmapped",
+    "orgName": "DefenseScoop",
+    "headline": "NDAA proposals would require DOD to reveal unsafe and unintended AI incidents",
+    "summary": "Tech experts welcomed the lawmakers' provisions, but urged for deeper accountability and public transparency.",
+    "sourceUrl": "https://defensescoop.com/2026/12/10/ndaa-proposals-for-dod-reporting-unsafe-ai-incidents/",
+    "sourceName": "DefenseScoop",
+    "sourceType": "press",
+    "themes": [],
+    "region": "US"
+  },
+  {
+    "id": "838edf6e26f9",
+    "date": "2026-12-10",
+    "org": "unmapped",
+    "orgName": "Defense One — All",
+    "headline": "NSA is working with AI companies to ward off spies",
+    "summary": "The signals-intelligence agency is also helping to advance research relevant to national security.",
+    "sourceUrl": "https://www.defenseone.com/threats/2026/12/nsa-teaming-ai-companies-tackle-foreign-spying-threats/417705/",
+    "sourceName": "Defense One — All",
+    "sourceType": "press",
+    "themes": [],
+    "region": "US"
+  },
+  {
     "id": "89d4860e2d2e",
     "date": "2026-12-09",
     "org": "unmapped",
