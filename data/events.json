@@ -1,5 +1,31 @@
 [
   {
+    "id": "5d12b8533ad3",
+    "date": "2026-12-12",
+    "org": "unmapped",
+    "orgName": "The Defense Post",
+    "headline": "GenAI.mil Users Build 600,000 AI Agents in Pentagon Platform’s First Year",
+    "summary": "US military and civilian personnel have built more than 600,000 AI agents on the Pentagon’s GenAI. mil platform in its first year, Google said, as the tool moves from chat into automating routine staff work.",
+    "sourceUrl": "https://thedefensepost.com/2026/12/12/genai-mil-users-build-600000-ai-agents-in-pentagon-platforms-first-year/",
+    "sourceName": "The Defense Post",
+    "sourceType": "press",
+    "themes": [],
+    "region": "US"
+  },
+  {
+    "id": "d3b12c74ff49",
+    "date": "2026-12-12",
+    "org": "unmapped",
+    "orgName": "Breaking Defense",
+    "headline": "Senate averts shutdown, passes funding stopgap with money for DoD AI, shipbuilding",
+    "summary": "The vote capped off a dramatic week on Capitol Hill, where a government shutdown seemed unavoidable until Thursday, when Senate Majority Leader John Thune announced that the upper chamber would take up the House’s bill.",
+    "sourceUrl": "https://breakingdefense.com/2026/12/senate-averts-shutdown-passes-funding-stopgap-with-money-for-dod-ai-shipbuilding/",
+    "sourceName": "Breaking Defense",
+    "sourceType": "press",
+    "themes": [],
+    "region": "US"
+  },
+  {
     "id": "2ed592130d26",
     "date": "2026-12-11",
     "org": "unmapped",
