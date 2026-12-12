@@ -1,5 +1,93 @@
 [
   {
+    "id": "2ed592130d26",
+    "date": "2026-12-11",
+    "org": "unmapped",
+    "orgName": "Breaking Defense",
+    "headline": "Army awards Carnegie Robotics $606M to develop autonomous logistics vehicles",
+    "summary": "The contract marks the first production award for the Army’s Autonomy Transport Vehicle System, which aims to reduce soldiers’ exposure to threats and ease the manpower burden of moving supplies.",
+    "sourceUrl": "https://breakingdefense.com/2026/12/army-awards-carnegie-robotics-606m-to-develop-autonomous-logistics-vehicles/",
+    "sourceName": "Breaking Defense",
+    "sourceType": "press",
+    "themes": [
+      "autonomy"
+    ],
+    "region": "US"
+  },
+  {
+    "id": "a52ccc5d2a40",
+    "date": "2026-12-11",
+    "org": "unmapped",
+    "orgName": "Breaking Defense",
+    "headline": "Army taps Oshkosh Defense to build autonomous vehicle platform for CAML-medium launcher",
+    "summary": "The autonomous mobility platform is the part of the CAML that controls the self-driving, optionally crewed base and the munitions pallet of the platform.",
+    "sourceUrl": "https://breakingdefense.com/2026/12/army-taps-oshkosh-defense-to-build-autonomous-vehicle-platform-for-caml-medium-launcher/",
+    "sourceName": "Breaking Defense",
+    "sourceType": "press",
+    "themes": [
+      "autonomy"
+    ],
+    "region": "US"
+  },
+  {
+    "id": "3d7263dd129c",
+    "date": "2026-12-11",
+    "org": "unmapped",
+    "orgName": "Defence Blog",
+    "headline": "Carnegie Robotics wins $605.7M deal for U.S. Army autonomous convoy trucks",
+    "summary": "The U. S. Army has awarded Pittsburgh-based Carnegie Robotics a contract worth up to $605.7 million to produce and support the Autonomous Transport Vehicle System, the kit the service is fielding to let heavy logistics trucks drive themselves in convoys.",
+    "sourceUrl": "https://defence-blog.com/carnegie-robotics-wins-605-7m-deal-for-u-s-army-autonomous-convoy-trucks/",
+    "sourceName": "Defence Blog",
+    "sourceType": "press",
+    "themes": [
+      "autonomy"
+    ],
+    "region": "Europe"
+  },
+  {
+    "id": "ba4b24c49813",
+    "date": "2026-12-11",
+    "org": "unmapped",
+    "orgName": "Air & Space Forces Magazine",
+    "headline": "Facing Cyberattack Swarms, Air Force Turns to AI Tools for Faster Analysis",
+    "summary": "Facing swarms of cyberattacks, the Air Force is deploying two commercial AI tools to assist human analysts in defending the service’s networks. Lt. Gen.",
+    "sourceUrl": "https://www.airandspaceforces.com/cyberattack-swarms-air-force-ai-tools-analysis/",
+    "sourceName": "Air & Space Forces Magazine",
+    "sourceType": "press",
+    "themes": [
+      "cyber"
+    ],
+    "region": "US"
+  },
+  {
+    "id": "1a605c717de7",
+    "date": "2026-12-11",
+    "org": "unmapped",
+    "orgName": "Defence Blog",
+    "headline": "France tests voice-recognition AI on Mirage 2000 fighter",
+    "summary": "A French Mirage 2000 fighter has flown with an artificial intelligence program that listens to tactical instructions, transcribes them in real time and pulls out the keywords, as France’s defense procurement agency moves to lighten the workload of pilots who will soon be…",
+    "sourceUrl": "https://defence-blog.com/france-tests-voice-recognition-ai-on-mirage-2000-fighter/",
+    "sourceName": "Defence Blog",
+    "sourceType": "press",
+    "themes": [],
+    "region": "Europe"
+  },
+  {
+    "id": "ec5875602755",
+    "date": "2026-12-11",
+    "org": "unmapped",
+    "orgName": "Defense News",
+    "headline": "Lockheed demonstrates drone swarm autonomy, guided test of potential Stinger replacement",
+    "summary": "The two tests included a single operator directing a swarm of more than 30 small uncrewed aircraft and the company's candidate to replace the U. S. Army’s FIM-92 Stinger missile completing a guided flight test.",
+    "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/11/lockheed-demonstrates-drone-swarm-autonomy-guided-test-of-potential-stinger-replacement/",
+    "sourceName": "Defense News",
+    "sourceType": "press",
+    "themes": [
+      "autonomy"
+    ],
+    "region": "US"
+  },
+  {
     "id": "6c5faa0ac4fb",
     "date": "2026-12-10",
     "org": "unmapped",
