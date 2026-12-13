@@ -1,5 +1,46 @@
 [
   {
+    "id": "77cff5ac91b5",
+    "date": "2026-12-13",
+    "org": "unmapped",
+    "orgName": "Defence Blog",
+    "headline": "British startup’s undersea autonomy software wins NATO spot",
+    "summary": "British subsea defense startup Ray Systems has been picked for NATO’s 2027 Defence Innovation Accelerator for the North Atlantic cohort, where it will work to extend its NelsonOS autonomy software beyond the underwater vehicle it now runs on, the company said Thursday.",
+    "sourceUrl": "https://defence-blog.com/british-startups-undersea-autonomy-software-wins-nato-spot/",
+    "sourceName": "Defence Blog",
+    "sourceType": "press",
+    "themes": [
+      "autonomy"
+    ],
+    "region": "Europe"
+  },
+  {
+    "id": "52cee493dc9e",
+    "date": "2026-12-13",
+    "org": "unmapped",
+    "orgName": "The Defense Post",
+    "headline": "Denmark Runs Entire Military Exercise With AI for First Time",
+    "summary": "Denmark’s armed forces have conducted an entire exercise with artificial intelligence for the first time, playing out crisis and war scenarios from the Arctic to NATO’s eastern flank.",
+    "sourceUrl": "https://thedefensepost.com/2026/12/13/denmark-runs-entire-military-exercise-with-ai-for-first-time/",
+    "sourceName": "The Defense Post",
+    "sourceType": "press",
+    "themes": [],
+    "region": "US"
+  },
+  {
+    "id": "bf53adc3b9f9",
+    "date": "2026-12-13",
+    "org": "unmapped",
+    "orgName": "The Defense Post",
+    "headline": "India Deploys Offline AI Translator for Mandarin Along China Border",
+    "summary": "The Indian Army has deployed an artificial intelligence tool that translates spoken Mandarin offline for patrols facing China, Deccan Herald reported, citing the Press Trust of India.",
+    "sourceUrl": "https://thedefensepost.com/2026/12/13/india-deploys-offline-ai-translator-for-mandarin-along-china-border/",
+    "sourceName": "The Defense Post",
+    "sourceType": "press",
+    "themes": [],
+    "region": "US"
+  },
+  {
     "id": "5d12b8533ad3",
     "date": "2026-12-12",
     "org": "unmapped",
