@@ -1,5 +1,61 @@
 [
   {
+    "id": "1d14120c8d3f",
+    "date": "2026-12-14",
+    "org": "unmapped",
+    "orgName": "Defense One — All",
+    "headline": "PACOM, state of Hawaii using AI to detect potential biothreats",
+    "summary": "“The intelligence record is really quite clear” on China’s pursuit of bioweapons, Adm. Paparo said.",
+    "sourceUrl": "https://www.defenseone.com/threats/2026/12/pacom-state-hawaii-using-ai-detect-potential-biothreats/417779/",
+    "sourceName": "Defense One — All",
+    "sourceType": "press",
+    "themes": [],
+    "region": "US"
+  },
+  {
+    "id": "0b51b6bd4288",
+    "date": "2026-12-14",
+    "org": "unmapped",
+    "orgName": "The Defense Post",
+    "headline": "Poland Orders German-Made Vector AI Reconnaissance Drone Systems",
+    "summary": "Poland has ordered several dozen Vector AI reconnaissance drone systems from Germany’s Quantum Systems.",
+    "sourceUrl": "https://thedefensepost.com/2026/12/14/poland-vector-ai-drone/",
+    "sourceName": "The Defense Post",
+    "sourceType": "press",
+    "themes": [
+      "isr"
+    ],
+    "region": "US"
+  },
+  {
+    "id": "07efa292c37c",
+    "date": "2026-12-14",
+    "org": "unmapped",
+    "orgName": "Breaking Defense",
+    "headline": "The missing ingredient in AI-powered military intelligence is persistent satellite coverage",
+    "summary": "[Sponsored] A steady flow of big-picture intelligence helps paint a clear picture of what is changing and why it matters.",
+    "sourceUrl": "https://breakingdefense.com/2026/12/the-missing-ingredient-in-ai-powered-military-intelligence-is-persistent-satellite-coverage/",
+    "sourceName": "Breaking Defense",
+    "sourceType": "press",
+    "themes": [],
+    "region": "US"
+  },
+  {
+    "id": "6148583f943f",
+    "date": "2026-12-14",
+    "org": "unmapped",
+    "orgName": "The Defense Post",
+    "headline": "US Army Selects Oshkosh to Develop Mobility Platform for CAML Autonomous Launcher",
+    "summary": "Oshkosh Defense has been selected to develop the Autonomous Mobility Platform for the US Army's Common Autonomous Multi-Domain Launcher Medium program.",
+    "sourceUrl": "https://thedefensepost.com/2026/12/14/oshkosh-caml-autonomous-launcher/",
+    "sourceName": "The Defense Post",
+    "sourceType": "press",
+    "themes": [
+      "autonomy"
+    ],
+    "region": "US"
+  },
+  {
     "id": "77cff5ac91b5",
     "date": "2026-12-13",
     "org": "unmapped",
