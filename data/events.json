@@ -1,5 +1,35 @@
 [
   {
+    "id": "ca4ae24252c4",
+    "date": "2026-12-15",
+    "org": "unmapped",
+    "orgName": "Air & Space Forces Magazine",
+    "headline": "Air Force Seeks AI Agents to Unify Air and Missile Defense Data for AOCs",
+    "summary": "The Air Force is looking to commercial software and possible artificial intelligence agents to help it create a common picture for air and missile defense data as part of its larger push to create a next-generation air operations center.",
+    "sourceUrl": "https://www.airandspaceforces.com/air-force-seeks-ai-agents-to-unify-air-and-missile-defense-data/",
+    "sourceName": "Air & Space Forces Magazine",
+    "sourceType": "press",
+    "themes": [
+      "data"
+    ],
+    "region": "US"
+  },
+  {
+    "id": "86b1b74dcd62",
+    "date": "2026-12-15",
+    "org": "unmapped",
+    "orgName": "DefenseScoop",
+    "headline": "DOD-led industry day, new Hegseth memo reflect Trump administration’s latest plans for Autonomous Warfare Command",
+    "summary": "Secretary of Defense Pete Hegseth unveiled eight Drone Dominance product lines on Tuesday.",
+    "sourceUrl": "https://defensescoop.com/2026/12/15/autonomous-warfare-command-hegseth-industry-day/",
+    "sourceName": "DefenseScoop",
+    "sourceType": "press",
+    "themes": [
+      "autonomy"
+    ],
+    "region": "US"
+  },
+  {
     "id": "1d14120c8d3f",
     "date": "2026-12-14",
     "org": "unmapped",
