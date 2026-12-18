@@ -13,6 +13,34 @@
     "region": "US"
   },
   {
+    "id": "76f5130469b1",
+    "date": "2026-12-17",
+    "org": "unmapped",
+    "orgName": "Defense One — All",
+    "headline": "Defense firms can use Chinese AI for now, but new rules may loom ahead",
+    "summary": "Congress and the White House eye restrictions and disclosure requirements.",
+    "sourceUrl": "https://www.defenseone.com/business/2026/12/defense-firms-can-use-chinese-ai-now-new-rules-may-loom-ahead/417870/",
+    "sourceName": "Defense One — All",
+    "sourceType": "press",
+    "themes": [],
+    "region": "US"
+  },
+  {
+    "id": "69e67d9d492d",
+    "date": "2026-12-17",
+    "org": "unmapped",
+    "orgName": "DefenseScoop",
+    "headline": "Sempulse prototyping AI triage device following DIU, Army prize challenge",
+    "summary": "The service has already deployed its HaloCRM monitoring system with the 4th Infantry Division as it scaled Next Generation Command and Control throughout the past year.",
+    "sourceUrl": "https://defensescoop.com/2026/12/17/ai-medical-triage-device-sempulse-army-diu/",
+    "sourceName": "DefenseScoop",
+    "sourceType": "press",
+    "themes": [
+      "c2"
+    ],
+    "region": "US"
+  },
+  {
     "id": "cfee47762d1c",
     "date": "2026-12-16",
     "org": "unmapped",
@@ -3171,7 +3199,7 @@
     "org": "unmapped",
     "orgName": "Naval News",
     "headline": "Blue Ops and Havoc Partner to Develop Open-Architecture Autonomous Maritime Defense Systems",
-    "summary": "Red Cat Holdings, Inc. , a U. S.",
+    "summary": "Coverage from Naval News. Open the article to read the full report.",
     "sourceUrl": "https://www.navalnews.com/naval-news/2026/08/blue-ops-and-havoc-partner-to-develop-open-architecture-autonomous-maritime-defense-systems/",
     "sourceName": "Naval News",
     "sourceType": "press",
