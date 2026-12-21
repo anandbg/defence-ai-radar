@@ -1,5 +1,48 @@
 [
   {
+    "id": "948bf07de58b",
+    "date": "2026-12-21",
+    "org": "unmapped",
+    "orgName": "Defense News",
+    "headline": "Pentagon embraces generative AI but results remain unclear, review says",
+    "summary": "The Pentagon reported widespread use of AI tools across its workforce, but offered little evidence of improved services.",
+    "sourceUrl": "https://www.defensenews.com/pentagon/2026/12/21/pentagon-embraces-generative-ai-but-results-remain-unclear/",
+    "sourceName": "Defense News",
+    "sourceType": "press",
+    "themes": [
+      "genai"
+    ],
+    "region": "US"
+  },
+  {
+    "id": "82c3d7f49b10",
+    "date": "2026-12-21",
+    "org": "unmapped",
+    "orgName": "The Defense Post",
+    "headline": "South Korea to Let Conscripts Serve 3 Years as Tech Sergeants Running Drones, AI",
+    "summary": "South Korea's government and ruling party have agreed to let conscripts serve three years as noncommissioned officers operating drones, robots, and other advanced weapons, Yonhap reported.",
+    "sourceUrl": "https://thedefensepost.com/2026/12/21/south-korea-conscripts-tech-sergeants-drones/",
+    "sourceName": "The Defense Post",
+    "sourceType": "press",
+    "themes": [],
+    "region": "US"
+  },
+  {
+    "id": "dbc769cd5f2e",
+    "date": "2026-12-20",
+    "org": "uk-mod",
+    "orgName": "UK MoD / Defence AI Centre",
+    "headline": "UK invests in sovereign AI infrastructure to accelerate military innovation with Ukraine",
+    "summary": "The Ministry of Defence is working with British company Valarian to build a secure system for storing and sharing sensitive military data.",
+    "sourceUrl": "https://www.gov.uk/government/news/uk-invests-in-sovereign-ai-infrastructure-to-accelerate-military-innovation-with-ukraine",
+    "sourceName": "UK Gov — Ministry of Defence",
+    "sourceType": "official",
+    "themes": [
+      "data"
+    ],
+    "region": "UK"
+  },
+  {
     "id": "47304333d469",
     "date": "2026-12-20",
     "org": "unmapped",
