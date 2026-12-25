@@ -1,5 +1,48 @@
 [
   {
+    "id": "7cf5e8791824",
+    "date": "2026-12-25",
+    "org": "unmapped",
+    "orgName": "The Defense Post",
+    "headline": "Shield AI Pilot Software Flew US Drone Wingman’s First Live-Target Missile Shot",
+    "summary": "Shield AI said its Hivemind artificial intelligence pilot planned, flew, and fired the missile shot that gave the US Air Force its first live-target launch from a drone wingman.",
+    "sourceUrl": "https://thedefensepost.com/2026/12/25/shield-ai-pilot-software-flew-us-drone-wingmans-first-live-target-missile-shot/",
+    "sourceName": "The Defense Post",
+    "sourceType": "press",
+    "themes": [],
+    "region": "US"
+  },
+  {
+    "id": "281ca8ad2d91",
+    "date": "2026-12-25",
+    "org": "unmapped",
+    "orgName": "Defence Blog",
+    "headline": "UK defense company to get RAPTOR 6×6 autonomous vehicle",
+    "summary": "A driverless six-wheeled vehicle that can haul a ton of supplies across rough ground is about to be delivered to a UK-based multinational defense company, according to the head of the small British firm supplying it.",
+    "sourceUrl": "https://defence-blog.com/uk-defense-company-to-get-raptor-6x6-autonomous-vehicle/",
+    "sourceName": "Defence Blog",
+    "sourceType": "press",
+    "themes": [
+      "autonomy"
+    ],
+    "region": "Europe"
+  },
+  {
+    "id": "5ba2ef40ddbe",
+    "date": "2026-12-24",
+    "org": "unmapped",
+    "orgName": "DefenseScoop",
+    "headline": "Pentagon unveils new cyber strategy that highlights AI threats and opportunities",
+    "summary": "The long-awaited document was signed off by Secretary of Defense Pete Hegseth.",
+    "sourceUrl": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/",
+    "sourceName": "DefenseScoop",
+    "sourceType": "press",
+    "themes": [
+      "cyber"
+    ],
+    "region": "US"
+  },
+  {
     "id": "45a8ebafbe52",
     "date": "2026-12-22",
     "org": "unmapped",
