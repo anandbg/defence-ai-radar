@@ -1,5 +1,20 @@
 [
   {
+    "id": "65f02c3cfb06",
+    "date": "2026-12-30",
+    "org": "unmapped",
+    "orgName": "Defense News",
+    "headline": "SOCOM, Marines get autonomous drone killer that can take out Shaheds",
+    "summary": "Another weapon has arrived in the Pentagon's autonomous arsenal: a drone-killing drone that can reach speeds of nearly 200 miles per hour.",
+    "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds/",
+    "sourceName": "Defense News",
+    "sourceType": "press",
+    "themes": [
+      "autonomy"
+    ],
+    "region": "US"
+  },
+  {
     "id": "9fc15e2ea224",
     "date": "2026-12-28",
     "org": "unmapped",
