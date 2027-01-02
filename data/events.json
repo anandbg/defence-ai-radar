@@ -1,5 +1,21 @@
 [
   {
+    "id": "638bc5f52813",
+    "date": "2027-01-02",
+    "org": "unmapped",
+    "orgName": "The Defense Post",
+    "headline": "US Marines Send Hawaii Radar Data to California in Test of AI Command Project",
+    "summary": "US Marines in Hawaii have sent radar data across the Pacific to California, connecting a front-line regiment to the service’s push for command and control backed by artificial intelligence.",
+    "sourceUrl": "https://thedefensepost.com/2027/01/02/us-marines-send-hawaii-radar-data-to-california-in-test-of-ai-command-project/",
+    "sourceName": "The Defense Post",
+    "sourceType": "press",
+    "themes": [
+      "c2",
+      "data"
+    ],
+    "region": "US"
+  },
+  {
     "id": "65f02c3cfb06",
     "date": "2026-12-30",
     "org": "unmapped",
